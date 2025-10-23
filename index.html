@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Website</title>
+    <link rel="shortcut icon"
+        href="https://cdni.iconscout.com/illustration/premium/thumb/furniture-store-5093130-4245502.png"
+        type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Playwrite+HU:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Playwrite+HU:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HU:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HU:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            font-family: "Cardo", serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        h1 {
+            font-family: "Playfair Display", serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+
+        }
+
+        h5 {
+
+            font-family: "EB Garamond", serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+
+        h4 {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+        }
+        .play-icon {
+      transition: transform 0.3s ease;
+    }
+    .play-icon:hover {
+      transform: scale(1.2);
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="bg-success">
+            <h5 class="text-center py-2 fw-bolder text-white"> Extra 20% off* on all Home products</h5>
+        </div>
+        <div class="d-flex justify-content-evenly align-items-evenly p-3 ">
+            <a href="#" class="text-decoration-none text-success-emphasis">Sell on PepperFry</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Become a Franchisee</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Buy in Bulk</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Track Your Order</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Contact Us</a>
+
+        </div>
+        <div>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <img src="https://cdn2.iconfinder.com/data/icons/furniture-home-living-filled-outline/64/living_room-1024.png"
+                        width="60px" height="50px" alt="">
+                    <a class="navbar-brand fs-1 text-success" href="#">Wood World</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarScroll">
+                        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll"
+                            style="--bs-scroll-height: 100px;">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Feature</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link" href="#">Pricing</a>
+                            </li>
+
+
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <i class="fa-solid fa-store fa-fade fs-3 p-2"></i>
+                            <i class="fa-solid fa-heart fa-fade fs-3 p-2"></i>
+                            <i class="fa-solid fa-cart-shopping fa-fade fs-3 p-2"></i>
+                            <i class="fa-solid fa-user fa-fade fs-3 p-2"></i>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="d-flex justify-content-evenly align-items-evenly p-3 ">
+            <a href="#" class="text-decoration-none text-success-emphasis">Furniture</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Sofas & Seating</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Mattresses</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Home Decor</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Furnishings</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Lamps & Lighting</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Kitchen & Dining</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Luxury</a>
+            <a href="#" class="text-decoration-none text-success-emphasis">Modular</a>
+
+        </div>
+        <div id="carouselExampleFade" class="carousel slide carousel-fade">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://cdn.pixabay.com/photo/2017/08/27/10/16/interior-2685521_1280.jpg"
+                        height="600px" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://cdn.pixabay.com/photo/2016/11/19/13/06/bed-1839183_1280.jpg"
+                        height="600px" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://cdn.pixabay.com/photo/2017/03/28/12/10/chairs-2181947_1280.jpg"
+                        height="600px" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <h1 class="text-center my-3">Top Pick For You</h1>
+        <p class="text-center my-2">Impressive Collection For Your Dream Home</p>
+        <div class="row p-5">
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/icon1.jpg"
+                    width="180px" height="150px" alt="">
+                <h5 class=" p-2 ">Sofa Set</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/icon2.jpg"
+                    width="180px" height="150px" alt="">
+                <h5 class="p-2">Beds</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.bonanzastatic.com/afu/images/74d8/431b/30d4_7602268948/__57.jpg" width="150px"
+                    height="150px" alt="">
+                <h5 class="p-2">Dining Table Sets</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://i.pinimg.com/originals/ed/4f/9a/ed4f9af68b9b9a77c303ce706d757750.jpg" width="150px"
+                    height="150px" alt="">
+                <h5 class="p-2">Sofa cum Beds</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://en.idei.club/uploads/posts/2023-03/1679182923_en-idei-club-p-modern-tv-unit-designs-dizain-13.jpg"
+                    width="150px" height="150px" alt="">
+                <h5 class="p-2">TV Units</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle" src="https://nimvo.com/wp-content/uploads/2017/10/Modern-Bookcase.jpg"
+                    width="150px" height="150px" alt="">
+                <h5 class="p-2">Book Shelves</h5>
+            </div>
+
+        </div>
+
+        <div class="row p-2">
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://cdn.shopify.com/s/files/1/0328/1529/products/YNJ-16909C5_b_s_1918x1918.jpg?v=1667298195"
+                    width="150px" height="150px" alt="">
+                <h5 class="p-2">Coffee Tables</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="data:image/webp;base64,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" width="150px"
+                    height="150px" alt="">
+                <h5 class="p-2">Study Tables</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/icon17.jpg"
+                    width="180px" height="150px" alt="">
+                <h5 class="p-2">Outdoor</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://static.wixstatic.com/media/59fa67_1334a1fba5a64b4da12c37b705928573~mv2.jpg/v1/fill/w_1000,h_945,al_c,q_85,usm_0.66_1.00_0.01/59fa67_1334a1fba5a64b4da12c37b705928573~mv2.jpg"
+                    width="150px" height="150px" alt="">
+                <h5 class="p-2r">Home Decor</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/icon9.jpg"
+                    width="180px" height="150px" alt="">
+                <h5 class="p-2">Home Furnishing</h5>
+            </div>
+            <div class="col-2 text-center">
+                <img class="rounded-circle"
+                    src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/icon5.jpg"
+                    width="180px" height="150px" alt="">
+                <h5 class="p-2">Sale</h5>
+            </div>
+
+
+        </div>
+        </section>
+        <section>
+            <h1 class="text-center mt-3">Explore Essential Home Furniture</h1>
+            <p class="text-center my-3">Design Your Home Decor,Your WAy</p>
+            <div class="row p-5">
+                <div class="col-3 text-center">
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/fabric-sofa/new-osbert-set/new-logo/1-750x650.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h4>Sofa Set</h4>
+                            <p class="card-text">From ₹ 38,788</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/bed-with-storage/adolph-bed-with-side-storage/revised/revised/honey/updated/honey/new-logo/1-750x650.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h4>Beds</h4>
+                            <p class="card-text">From ₹ 5,399</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/dining-set/6-seater/trish-advait-6-seater-dining-table-set-with-bench/updated/new-update/4.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h4>Dining Table Sets</h4>
+                            <p class="card-text">From ₹ 37,788</p>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/lamp-lighting-front.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h4>Lamps & Lighting</h4>
+                                <p class="card-text">From ₹ 718</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row p-5">
+
+                    <div class="col-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/sofa-beds/sereta-sofa-cum-bed/updated/honey/updated/new-logo/3-750x650.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h4>Sofa Cum Beds</h4>
+                                <p class="card-text">From ₹ 6,899</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/coffee-table/petlin-coffee-table-revised/revised/honey/revised/new-logo/1-750x650.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h4>Coffee Tables</h4>
+                                <p class="card-text">From ₹ 2,499</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/wardrobe/cambrey-double-door-wardrobe-with-mirror/revised/honey/updated/new-logo/1-750x650.jpg"
+                                class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h4>Wardrobes</h4>
+                                <p class="card-text">From ₹ 8,499</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://images.woodenstreet.de/wsnew2024/static-webmedia/images/home-new1/home-temple-front.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h4>Home Temple</h4>
+                                <p class="card-text">From ₹ 5,399</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <section>
+   <section class="bg-light py-5">
+  <h1 class="text-center">Their Words, Our Pride</h1>
+  <p class="text-center mb-4">Happy Words Of Our Happy Customers</p>
+
+<div class="container my-4">
+    <div id="videoCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/eD0ZIy1xxYE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCm_ouydrDceq1kro9kLP5uoUY-IA" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://www.youtube.com/watch?v=eD0ZIy1xxYE" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/eD0ZIy1xxYE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCm_ouydrDceq1kro9kLP5uoUY-IAg" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">Mr. Manish Gadhvi, CEO of Funds India in B2B Design, was looking for office furniture that doesn’t give the traditional boring vibes. And here, he got the desired fun-filled, vibrant office space that perfectly matched his creative vision and brought energy to his workplace.</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Mr. Manish Gadhvi</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/6D88bEsJ_vU/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB5ciLXV7-PlLOF8DLnZ74R1B74g" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://youtu.be/6D88bEsJ_vU?si=2YOFrykwWOAIu8O6" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/6D88bEsJ_vU/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB5ciLXV7-PlLOF8DLnZ74R1B74g" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">Ms. Aarti Rajendra Shetty furnished the model flat of ‘Disha Pursuit of Elements’. From living room to master bedroom, green room to guest bedroom, every room was decorated and styled with unique designs, premium finishes, and a warm, welcoming ambiance that made the space stand out.</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Ms. Aarti Rajendra Shetty</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/VKJC6i-_nxE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMvps00yXQmg8ic7bAoirJEz99Cw" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://youtu.be/VKJC6i-_nxE?si=9DD_ubBRXhFoqSMa" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/VKJC6i-_nxE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMvps00yXQmg8ic7bAoirJEz99Cw" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">Mr. Sudheer Kumar KK and Sreedevi Madhavan, after visiting our showroom, liked our collection in just one glance. Since they chose to buy from us, they were delighted with their entire furniture experience, from design selection to delivery, and felt it truly transformed their home.</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Mr. Sudheer KK and Sreedevi Madhavan</p>
+                </div>
+              </div>
+            </div>
+           
+          </div>
+        </div>
+        
+
+        <!-- Slide 2 -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/5VSS9dXwBD4/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0m3qyq6-ZrlHXXYA60D8tNDth3A" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://youtu.be/5VSS9dXwBD4?si=0RQX0bMNKNqiZFXV" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/5VSS9dXwBD4/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0m3qyq6-ZrlHXXYA60D8tNDth3A" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">The moment Mr. and Mrs. Karlekar walked into the store, they instantly fell in love with the sofa set. To furnish their living room, they also bought an accent chair and bench, which they loved due to the comfort, craftsmanship, and style that perfectly suited their home décor</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Mr. and Mrs. Karlekar</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/temX3SPOkiE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABjSbpj-jeLm82UfEiweMHgRN34Q" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://youtu.be/temX3SPOkiE?si=stUZUQb5szmQhlHw" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/temX3SPOkiE/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABjSbpj-jeLm82UfEiweMHgRN34Q" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">Wooden Street Diaries — Mr. Prashant Joseph and Mrs. Clara Kurian, Bengaluru
+Mr. Prashant Joseph and Mrs. Clara Kurian enjoyed shopping with us due to our exclusive and trendy furniture. What they loved the most is our functional and space-efficient furniture that perfectly fit their home and lifestyle, adding both elegance and practicality.</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Mr. Prashant Joseph and Mrs. Clara Kurian</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100">
+                <div class="position-relative">
+                  <img src="https://i.ytimg.com/vi/jEBQLH_aq6Q/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmxrV4_20uxt3hpfECSUGNKk3Tzw" class="card-img-top" alt="Customer testimonial">
+                  <a href="https://youtu.be/D6tpe1M4mqY?si=lurPRe2RXDLmX6eP" target="_blank" class="position-absolute top-50 start-50 translate-middle">
+                    <img src="https://i.ytimg.com/vi/jEBQLH_aq6Q/sddefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmxrV4_20uxt3hpfECSUGNKk3Tzw" width="60" class="play-icon" />
+                  </a>
+                </div>
+                <div class="card-body">
+                  <p class="card-text small">Mr. Vivek and Mrs. Jigyasa Agrawal, Bengaluru
+With our interior design services, Mr. and Mrs. Agrawal were mesmerized; right from the entrance, you can see how beautifully we transformed their living room, master bedroom, modular kitchen, and dining space into a cohesive, stylish, and welcoming home.</p>
+                  <div class="text-warning">★★★★★</div>
+                  <p class="fw-bold mt-2">Mr. Vivek and Mrs. Jigyasa Agrawal</p>
+                </div>
+              </div>
+            </div>
+           
+          </div>
+        </div>
+        <!-- Add more slides here if needed -->
+
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#videoCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#videoCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</section>
+
+<section style="width: 100%; margin: 0 auto; text-align: center;">
+    <h1>Gallery</h1>
+
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse; width: 100%;">
+
+        <!-- First Row -->
+        <tr>
+            <td style="padding: 20px; width: 40%;">
+                <a href="https://www.simplysofas.in/collections.php/sofas">a
+                    <div style="position: relative;">
+                        <img src="https://images.furnituredealer.net/img/products/signature_design_by_ashley/color/chamberly%20-%201195589344_2430216%2B34%2B77%2B46%2B56-b0.jpg" 
+                             alt="Sofas" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+                        <span style="position: absolute; bottom: 10px; left: 10px; color: rgb(195, 227, 200); font-size: 20px; font-weight: bold;">SOFAS</span>
+                    </div>
+                </a>
+            </td>
+
+            <td style="padding: 20px; width: 30%;">
+                <a href="https://www.simplysofas.in/collections.php/recliners">
+                    <div style="position: relative;">
+                        <img src="https://foter.com/photos/426/33-5-wide-classic-and-traditional-breathable-top-grain-genuine-leather-pushback-recliner-with-rivet.jpg" 
+                             alt="Recliners" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+                        <span style="position: absolute; bottom: 10px; left: 10px; color: rgb(198, 242, 205); font-size: 20px; font-weight: bold;">RECLINERS</span>
+                    </div>
+                </a>
+            </td>
+
+            <td style="padding: 20px; width: 30%;">
+                <a href="https://www.simplysofas.in/collections.php/dining">
+                    <div style="position: relative;">
+                        <img src="https://images.livspace-cdn.com/w:1440/q:100/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/ond-1634120396-Obfdc/jas-1657179080-NnXAg/dining-1657259408-m1BmF/108-1665070042-edhCm.jpg" 
+                             alt="Dining" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+                        <span style="position: absolute; bottom: 10px; left: 10px; color: rgb(195, 242, 214); font-size: 20px; font-weight: bold;">DINING</span>
+                    </div>
+                </a>
+            </td>
+        </tr>
+
+        <!-- Second Row -->
+        <tr>
+            <td colspan="2" style="padding: 20px; width: 70%;">
+                <a href="https://www.simplysofas.in/collections.php/kitchens">
+                    <div style="position: relative;">
+                        <img src="https://www.housedecorx.com/wp-content/uploads/2018/05/Ultra-Modern-Kitchen-1.jpg" 
+                             alt="Kitchens" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+                        <span style="position: absolute; bottom: 10px; left: 10px; color: rgb(201, 240, 219); font-size: 20px; font-weight: bold;">KITCHENS</span>
+                    </div>
+                </a>
+            </td>
+
+            <td style="padding: 20px; width: 30%;">
+                <a href="https://www.simplysofas.in/collections.php/wardrobes">
+                    <div style="position: relative;">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.RDRIU7K8IlYD-p6UQIB5wAAAAA?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" 
+                             alt="Wardrobes" style="width: 100%; height: 300px; object-fit: cover; display: block;">
+                        <span style="position: absolute; bottom: 10px; left: 10px; color: rgb(194, 233, 213); font-size: 20px; font-weight: bold;">WARDROBES</span>
+                    </div>
+                </a>
+            </td>
+        </tr>
+    </table>
+</section>
+<br>
+<br>
+<section>
+<h1>Frequently Asked Questions</h1>
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Do you deliver outdoor furniture Australia-wide?
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Yes, we deliver outdoor furniture to all major cities and regional areas across Australia. Delivery times may vary depending on your location, and our team will provide an estimated delivery date once your order is confirmed.
+
+</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+      What is the warranty on your outdoor furniture?
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Our warranty covers replacing or repairing any outdoor furniture with a manufacturing or material defect. This ensures that your purchase is protected against faults not caused by misuse or natural wear and tear.
+Find more details here.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+      Do you offer assembly services for outdoor furniture?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Yes, we provide assembly services for most of our outdoor furniture items. This service can be requested at the time of purchase for an additional fee, ensuring your furniture is set up safely and correctly.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+      Do you have a showroom where I can view your outdoor furniture in person?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Absolutely! We have a showroom where you can see, touch, and test our outdoor furniture before making a purchase. Our friendly staff will be available to guide you through styles, materials, and care tips.
+
+</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+       Do you offer design consultation services for outdoor furniture selection?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Yes, we offer complimentary design consultation services. Our experts can help you choose the right styles, colors, and layouts to suit your outdoor living space perfectly.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+         What is the return policy for outdoor furniture?
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">We accept returns on outdoor furniture within 14 days of delivery, provided the items are unused, in their original packaging, and accompanied by proof of purchase. Refunds or exchanges may be subject to inspection and restocking fees.
+
+</div>
+    </div>
+  </div>
+</div>
+</section>
+
+    
+    </main>
+    <br><br>
+   <footer style="background-color: #0c0c0c; color: white;" class="pt-5 pb-3">
+  <div class="container p-4">
+    <!-- Section: Social media -->
+    <section class="mb-4 text-center">
+      <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+        <i class="fa-solid fa-truck"></i> We Ship Australia Wide
+      </a>
+      <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+        <i class="fa-solid fa-location-dot"></i> Find a Store
+      </a>
+      <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+        <i class="fa-solid fa-dollar-sign"></i> Money Back Guarantee
+      </a>
+      <a class="btn btn-outline-light btn-floating m-1" href="#!" role="button">
+        <i class="fa-solid fa-envelope"></i> Contact Us
+      </a>
+    </section>
+
+    <!-- Footer main content -->
+    <div class="row text-white">
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">Categories</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Outdoor dining</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Outdoor lounge</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Outdoor daybeds</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Outdoor chairs and tables</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Garden furniture</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Umbrellas</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Outdoor heating</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Sale</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Trade & Commercial</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">Why Outdoor Elegance?</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">About us</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">All products</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Contact us</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Gift Cards</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">Our Policies</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Terms & Conditions Of Use</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Terms & Conditions of Sale</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Delivery and pick up policy</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Warranty and Returns Policy</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Privacy policy</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">FAQs</a></li>
+          <li><a href="#" class="text-white text-decoration-none d-block mb-1">Cookies Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold mb-3">Newsletter</h6>
+        <p class="small mb-3">Subscribe to our newsletter for the latest news and updates</p>
+        <form class="d-flex mb-3">
+          <input type="email" class="form-control me-2" placeholder="Enter your email">
+          <button class="btn btn-outline-light" type="submit">&gt;</button>
+        </form>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-pinterest"></i>
+        <div class="d-flex">
+          <a href="#" class="text-white fs-5 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white fs-5 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white fs-5 me-3"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="text-white fs-5"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment & copyright -->
+    <div class="border-top border-light pt-3 text-center small">
+      <p class="mb-2">© 2025 Outdoor Elegance. All rights reserved</p>
+      <div class="d-flex justify-content-center gap-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa" height="25">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="MasterCard" height="25">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/American_Express_logo.svg" alt="AmEx" height="25">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" height="25">
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</html>
